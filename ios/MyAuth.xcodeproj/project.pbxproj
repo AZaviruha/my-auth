@@ -11,6 +11,21 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		D59A437E6C6A44FD9C82408F /* NotoSans-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B15AF158F86F490C8316A18D /* NotoSans-SemiBoldItalic.ttf */; };
+		A22ED7E4D580444A810082F9 /* NotoSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7403F0A4B4AB42B5B626D2EC /* NotoSans-Italic.ttf */; };
+		F08059F8CF1742A99157836D /* NotoSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE8741D9EF20468FB2F90B36 /* NotoSans-Regular.ttf */; };
+		FDC874DB384846EEBAD1D8FB /* NotoSans-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 441252B29D7D464094B91AA6 /* NotoSans-MediumItalic.ttf */; };
+		2A1CA61FB6F0413086622C1F /* NotoSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B24EF67D32B24AE4BFE6E76F /* NotoSans-Medium.ttf */; };
+		B7E75048ED3B40F1B829EB6E /* NotoSans-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BBC8EAEC60A544D4A011E9BD /* NotoSans-ExtraLight.ttf */; };
+		D7C062192CD34CEBB30304FA /* NotoSans-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9D23D228BCB49C08E9D90D4 /* NotoSans-LightItalic.ttf */; };
+		418670FAD9E749FEB8594B02 /* NotoSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5E5506A1F5704F559F5F9BEE /* NotoSans-Light.ttf */; };
+		04C111595C8E4CB79D35197B /* NotoSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 46A4CAC39CFC4F9C8F443B09 /* NotoSans-Bold.ttf */; };
+		41221DD8827C458C94704A0F /* NotoSans-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E79FB4F11E7B42D48F8918F6 /* NotoSans-BoldItalic.ttf */; };
+		9E4C447653704B42B8684194 /* NotoSans-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D14E6B6ADA874039BE870AF5 /* NotoSans-ThinItalic.ttf */; };
+		814DAA9D566A4B6DBB0E59F3 /* NotoSans-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BB2487EFB0BE4C6B813670C2 /* NotoSans-ExtraLightItalic.ttf */; };
+		E90334537B7E41B3BE176534 /* NotoSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E5F759653FD8418C94E3A924 /* NotoSans-ExtraBold.ttf */; };
+		25178DBDF3254208BBA8D2A0 /* NotoSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ED1BEFC42F5849FB998BB4F5 /* NotoSans-SemiBold.ttf */; };
+		FDC90FC1811749B2B2F110A4 /* NotoSans-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3DA3BCAE80F44AC49EFA4F62 /* NotoSans-Thin.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +39,21 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = MyAuth/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = MyAuth/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		B15AF158F86F490C8316A18D /* NotoSans-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "NotoSans-SemiBoldItalic.ttf"; path = "../assets/fonts/NotoSans-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7403F0A4B4AB42B5B626D2EC /* NotoSans-Italic.ttf */ = {isa = PBXFileReference; name = "NotoSans-Italic.ttf"; path = "../assets/fonts/NotoSans-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EE8741D9EF20468FB2F90B36 /* NotoSans-Regular.ttf */ = {isa = PBXFileReference; name = "NotoSans-Regular.ttf"; path = "../assets/fonts/NotoSans-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		441252B29D7D464094B91AA6 /* NotoSans-MediumItalic.ttf */ = {isa = PBXFileReference; name = "NotoSans-MediumItalic.ttf"; path = "../assets/fonts/NotoSans-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B24EF67D32B24AE4BFE6E76F /* NotoSans-Medium.ttf */ = {isa = PBXFileReference; name = "NotoSans-Medium.ttf"; path = "../assets/fonts/NotoSans-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BBC8EAEC60A544D4A011E9BD /* NotoSans-ExtraLight.ttf */ = {isa = PBXFileReference; name = "NotoSans-ExtraLight.ttf"; path = "../assets/fonts/NotoSans-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C9D23D228BCB49C08E9D90D4 /* NotoSans-LightItalic.ttf */ = {isa = PBXFileReference; name = "NotoSans-LightItalic.ttf"; path = "../assets/fonts/NotoSans-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5E5506A1F5704F559F5F9BEE /* NotoSans-Light.ttf */ = {isa = PBXFileReference; name = "NotoSans-Light.ttf"; path = "../assets/fonts/NotoSans-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		46A4CAC39CFC4F9C8F443B09 /* NotoSans-Bold.ttf */ = {isa = PBXFileReference; name = "NotoSans-Bold.ttf"; path = "../assets/fonts/NotoSans-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E79FB4F11E7B42D48F8918F6 /* NotoSans-BoldItalic.ttf */ = {isa = PBXFileReference; name = "NotoSans-BoldItalic.ttf"; path = "../assets/fonts/NotoSans-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D14E6B6ADA874039BE870AF5 /* NotoSans-ThinItalic.ttf */ = {isa = PBXFileReference; name = "NotoSans-ThinItalic.ttf"; path = "../assets/fonts/NotoSans-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BB2487EFB0BE4C6B813670C2 /* NotoSans-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "NotoSans-ExtraLightItalic.ttf"; path = "../assets/fonts/NotoSans-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E5F759653FD8418C94E3A924 /* NotoSans-ExtraBold.ttf */ = {isa = PBXFileReference; name = "NotoSans-ExtraBold.ttf"; path = "../assets/fonts/NotoSans-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ED1BEFC42F5849FB998BB4F5 /* NotoSans-SemiBold.ttf */ = {isa = PBXFileReference; name = "NotoSans-SemiBold.ttf"; path = "../assets/fonts/NotoSans-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3DA3BCAE80F44AC49EFA4F62 /* NotoSans-Thin.ttf */ = {isa = PBXFileReference; name = "NotoSans-Thin.ttf"; path = "../assets/fonts/NotoSans-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +104,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				AAF4475E030E4F1D9B0BE82C /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +127,29 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		AAF4475E030E4F1D9B0BE82C /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				B15AF158F86F490C8316A18D /* NotoSans-SemiBoldItalic.ttf */,
+				7403F0A4B4AB42B5B626D2EC /* NotoSans-Italic.ttf */,
+				EE8741D9EF20468FB2F90B36 /* NotoSans-Regular.ttf */,
+				441252B29D7D464094B91AA6 /* NotoSans-MediumItalic.ttf */,
+				B24EF67D32B24AE4BFE6E76F /* NotoSans-Medium.ttf */,
+				BBC8EAEC60A544D4A011E9BD /* NotoSans-ExtraLight.ttf */,
+				C9D23D228BCB49C08E9D90D4 /* NotoSans-LightItalic.ttf */,
+				5E5506A1F5704F559F5F9BEE /* NotoSans-Light.ttf */,
+				46A4CAC39CFC4F9C8F443B09 /* NotoSans-Bold.ttf */,
+				E79FB4F11E7B42D48F8918F6 /* NotoSans-BoldItalic.ttf */,
+				D14E6B6ADA874039BE870AF5 /* NotoSans-ThinItalic.ttf */,
+				BB2487EFB0BE4C6B813670C2 /* NotoSans-ExtraLightItalic.ttf */,
+				E5F759653FD8418C94E3A924 /* NotoSans-ExtraBold.ttf */,
+				ED1BEFC42F5849FB998BB4F5 /* NotoSans-SemiBold.ttf */,
+				3DA3BCAE80F44AC49EFA4F62 /* NotoSans-Thin.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +213,21 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				D59A437E6C6A44FD9C82408F /* NotoSans-SemiBoldItalic.ttf in Resources */,
+				A22ED7E4D580444A810082F9 /* NotoSans-Italic.ttf in Resources */,
+				F08059F8CF1742A99157836D /* NotoSans-Regular.ttf in Resources */,
+				FDC874DB384846EEBAD1D8FB /* NotoSans-MediumItalic.ttf in Resources */,
+				2A1CA61FB6F0413086622C1F /* NotoSans-Medium.ttf in Resources */,
+				B7E75048ED3B40F1B829EB6E /* NotoSans-ExtraLight.ttf in Resources */,
+				D7C062192CD34CEBB30304FA /* NotoSans-LightItalic.ttf in Resources */,
+				418670FAD9E749FEB8594B02 /* NotoSans-Light.ttf in Resources */,
+				04C111595C8E4CB79D35197B /* NotoSans-Bold.ttf in Resources */,
+				41221DD8827C458C94704A0F /* NotoSans-BoldItalic.ttf in Resources */,
+				9E4C447653704B42B8684194 /* NotoSans-ThinItalic.ttf in Resources */,
+				814DAA9D566A4B6DBB0E59F3 /* NotoSans-ExtraLightItalic.ttf in Resources */,
+				E90334537B7E41B3BE176534 /* NotoSans-ExtraBold.ttf in Resources */,
+				25178DBDF3254208BBA8D2A0 /* NotoSans-SemiBold.ttf in Resources */,
+				FDC90FC1811749B2B2F110A4 /* NotoSans-Thin.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
