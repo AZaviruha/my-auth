@@ -45,7 +45,7 @@ const baseAtom = atomWithStorage<string | null | undefined>(
 );
 const PENDING = 'PENDING';
 
-export const isPending = (value: unknown): value is 'PENDING' =>
+export const isAuthPending = (value: unknown): value is 'PENDING' =>
   value === PENDING;
 
 export const accessTokenAtom = unwrap(baseAtom, (prev) =>
@@ -62,7 +62,7 @@ export const getAccessToken = async (): Promise<string | null> => {
   const store = getDefaultStore();
   const token = store.get(accessTokenAtom) ?? null;
 
-  if (isPending(token)) {
+  if (isAuthPending(token)) {
     return (await store.get(accessTokenAtom)) ?? null;
   }
 

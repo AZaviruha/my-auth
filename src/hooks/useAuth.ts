@@ -1,13 +1,13 @@
 import { useAtom, useSetAtom } from 'jotai';
 import React from 'react';
 import { useCreateTokenMutation } from '@/hooks/api';
-import { accessTokenAtom, isPending, userAtom } from '@/store';
+import { accessTokenAtom, isAuthPending, userAtom } from '@/store';
 
 export const useAuth = () => {
   const [isInitialized, setIsInitialized] = React.useState(false);
   const [accessToken, setAccessToken] = useAtom(accessTokenAtom);
   const setUser = useSetAtom(userAtom);
-  const isAuthenticated = accessToken != null;
+  const isAuthenticated = accessToken != null && !isAuthPending(accessToken);
   const createTokenMutation = useCreateTokenMutation({});
 
   // ========================================== //
@@ -74,7 +74,7 @@ export const useAuth = () => {
   const isInitializedRef = React.useRef(false);
   React.useEffect(() => {
     if (!isInitializedRef.current) {
-      if (!isPending(accessToken)) {
+      if (!isAuthPending(accessToken)) {
         isInitializedRef.current = true;
         setIsInitialized(true);
       }
