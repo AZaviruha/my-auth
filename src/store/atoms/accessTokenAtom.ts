@@ -56,6 +56,7 @@ export const accessTokenAtom = unwrap(baseAtom, (prev) =>
 
 /**
  * Used to get token outside React.
+ * TODO: replace `fetch` by axios, add an interceptor to inject `Bearer <token>`
  */
 
 export const getAccessToken = async (): Promise<string | null> => {
