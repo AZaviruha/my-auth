@@ -1,4 +1,5 @@
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { Spinner } from '@/components/Spinner';
 import { useAuth } from '@/hooks';
 import { Home, Login, Profile } from '@/screens';
 import { AppRoutes } from './routes';
@@ -6,7 +7,11 @@ import { AppRoutes } from './routes';
 const Stack = createNativeStackNavigator();
 
 export const RootNavigator = () => {
-  const { isAuthenticated } = useAuth();
+  const { isAuthenticated, isPending } = useAuth();
+
+  if (isPending) {
+    return <Spinner />;
+  }
 
   return (
     <Stack.Navigator>

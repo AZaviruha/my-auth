@@ -1,9 +1,10 @@
 import { useAtom, useSetAtom } from 'jotai';
 import React from 'react';
 import { useCreateTokenMutation } from '@/hooks/api';
-import { AuthStore, accessTokenAtom, userAtom } from '@/store';
+import { accessTokenAtom, isPending, userAtom } from '@/store';
 
 export const useAuth = () => {
+  const [isInitialized, setIsInitialized] = React.useState(false);
   const [accessToken, setAccessToken] = useAtom(accessTokenAtom);
   const setUser = useSetAtom(userAtom);
   const isAuthenticated = accessToken != null;
@@ -15,15 +16,13 @@ export const useAuth = () => {
 
   const saveAccessToken = React.useCallback(
     async (token: string) => {
-      await AuthStore.saveToken(token);
-      setAccessToken(token);
+      await setAccessToken(token);
     },
     [setAccessToken],
   );
 
   const clearAccessToken = React.useCallback(async () => {
-    await AuthStore.clearToken();
-    setAccessToken(null);
+    await setAccessToken(null);
   }, [setAccessToken]);
 
   const resetAuthError = React.useCallback(() => {
@@ -40,12 +39,13 @@ export const useAuth = () => {
           password,
         });
 
-        await saveAccessToken(result.accessToken);
         setUser({
           id: result.id,
           firstName: result.firstName,
           lastName: result.lastName,
         });
+        await saveAccessToken(result.accessToken);
+        setIsInitialized(true);
       } catch {
         await clearAccessToken();
         setUser(null);
@@ -65,6 +65,23 @@ export const useAuth = () => {
   }, [clearAccessToken, setUser]);
 
   // ========================================== //
+  //                  EFFECTS                   //
+  // ========================================== //
+
+  /**
+   * Avoid flickering login page, before token is loaded from a storage
+   */
+  const isInitializedRef = React.useRef(false);
+  React.useEffect(() => {
+    if (!isInitializedRef.current) {
+      if (!isPending(accessToken)) {
+        isInitializedRef.current = true;
+        setIsInitialized(true);
+      }
+    }
+  }, [accessToken]);
+
+  // ========================================== //
 
   return {
     saveAccessToken,
@@ -74,5 +91,6 @@ export const useAuth = () => {
     logout,
     isAuthenticated,
     isError: createTokenMutation.isError,
+    isPending: !isInitialized || createTokenMutation.isPending,
   };
 };
